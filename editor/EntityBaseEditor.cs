@@ -27,7 +27,7 @@ public class EntityBaseEditor : Editor
                 System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Instance);
 
             GUILayout.BeginVertical();
-            foreach (var p in components.GetValue(entity) as Dictionary<Type, IComponent>)
+            foreach (var p in components.GetValue(entity) as Dictionary<int, IComponent>)
             {
                 if (p.Value != null)
                     EditorGUILayout.LabelField($"{p.Value.Show()}");
